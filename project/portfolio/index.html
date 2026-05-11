@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ailjohn Luna | Creative Technologist Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Side Navigation Bar - Fixed to left -->
+    <nav class="side-nav">
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <header id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1>Ailjohn Luna</h1>
+                <p class="title">Creative Technologist & UX Engineer</p>
+                <a href="#contact" class="cta-button">Let's Collaborate</a>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <p>I'm a Creative Technologist bridging the gap between design and engineering. With a background in both computer science and interactive media, I specialize in building immersive digital experiences that delight users and solve complex problems. My work focuses on accessibility, performance, and creating meaningful human-computer interactions.</p>
+                    <p>Over the past 6 years, I've collaborated with startups and enterprise companies to ship products used by millions. I'm passionate about design systems, motion design, and pushing the boundaries of what's possible on the web. When I'm not coding, I contribute to open-source projects and teach workshops on modern frontend development.</p>
+                    <p>My mission is to make technology more human-centric and inclusive. I believe that great software should be accessible to everyone, regardless of their abilities or background. I'm currently exploring Web3 technologies and their potential to create more equitable digital ecosystems.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <h2>Work Experience</h2>
+                
+                <div class="job-entry">
+                    <h3>Lead UX Engineer</h3>
+                    <p class="company">Innovation Labs | March 2022 - Present</p>
+                    <ul>
+                        <li>Architected and implemented a component library used across 12+ products, reducing development time by 35% and ensuring consistent user experience</li>
+                        <li>Led a team of 5 engineers in rebuilding the company's flagship analytics dashboard, resulting in 50% faster load times and 40% increase in user engagement</li>
+                        <li>Established design-to-code workflows and conducted accessibility audits achieving WCAG 2.1 AA compliance across all products</li>
+                    </ul>
+                </div>
+
+                <div class="job-entry">
+                    <h2>Frontend Developer & Designer</h2>
+                    <p class="company">Creative Digital Agency | August 2019 - February 2022</p>
+                    <ul>
+                        <li>Designed and developed 25+ responsive websites and web applications for clients including Fortune 500 companies and non-profits</li>
+                        <li>Implemented custom animations and micro-interactions that improved user retention by 28% across key client projects</li>
+                        <li>Mentored junior developers and conducted code reviews, establishing best practices that reduced technical debt by 40%</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <h2>Education</h2>
+                <div class="education-entry">
+                    <h3>Master of Science in Human-Computer Interaction</h3>
+                    <p class="institution">Stanford University | Graduated: June 2021</p>
+                    <p>Thesis: "Inclusive Design Patterns for Modern Web Applications" | GPA: 3.95/4.0 | Teaching Assistant for Advanced UI Development</p>
+                </div>
+                
+                <div class="education-entry" style="margin-top: 1.5rem;">
+                    <h3>Bachelor of Arts in Computer Science & Design</h3>
+                    <p class="institution">UC Berkeley | Graduated: May 2019</p>
+                    <p>Double Major | Dean's List (all semesters) | Relevant Coursework: Data Structures, Algorithms, UI/UX Design, Interactive Media</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2>Technical Skills</h2>
+                <ul class="skills-list">
+                    <li>React / Next.js</li>
+                    <li>Vue.js / Nuxt</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind CSS / SCSS</li>
+                    <li>Node.js / Express</li>
+                    <li>Figma / Adobe XD</li>
+                    <li>Web Accessibility (WCAG)</li>
+                    <li>GSAP / Framer Motion</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required placeholder="Your full name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject:</label>
+                        <input type="text" id="subject" name="subject" required placeholder="What is this regarding?">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Your message here..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2024 Ailjohn Luna. All rights reserved.</p>
+                <div class="footer-nav">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>
